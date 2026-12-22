@@ -2,8 +2,10 @@
 @font-face { font-family: 'Barlow Condensed'; src: url('/fonts/barlow-condensed-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
 @font-face { font-family: Barlow; src: url('/fonts/barlow-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
 @font-face { font-family: Barlow; src: url('/fonts/barlow-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
-@font-face { font-family: 'Barlow Fallback'; src: local('Arial'); size-adjust: 96%; ascent-override: 104%; descent-override: 21%; line-gap-override: 0%; }
-@font-face { font-family: 'Condensed Fallback'; src: local('Arial Narrow'), local('Arial'); size-adjust: 76%; ascent-override: 131%; descent-override: 26%; line-gap-override: 0%; }
+/* System fonts scaled to the width of Barlow, so that the page does not move when Barlow arrives. */
+@font-face { font-family: 'Barlow Fallback'; src: local('Arial'), local('Roboto'), local('Liberation Sans'); font-weight: 400; size-adjust: 94.8%; ascent-override: 105.5%; descent-override: 21.1%; line-gap-override: 0%; }
+@font-face { font-family: 'Barlow Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Roboto Bold'), local('Roboto-Bold'), local('Liberation Sans Bold'); font-weight: 600; size-adjust: 89.8%; ascent-override: 111.4%; descent-override: 22.3%; line-gap-override: 0%; }
+@font-face { font-family: 'Condensed Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Roboto Bold'), local('Roboto-Bold'), local('Liberation Sans Bold'); font-weight: 600 700; size-adjust: 68%; ascent-override: 147.1%; descent-override: 29.4%; line-gap-override: 0%; }
 
 :root {
 	--asphalt: #3a3d42;

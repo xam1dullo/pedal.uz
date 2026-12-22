@@ -43,7 +43,7 @@ function Layout() @{
 			<p>Trenajyor mashq uchun. U avtodromdagi instruktor bilan darsning oʻrnini bosmaydi, baholari ham imtihon baholari emas.</p>
 			<ul>
 				<li><a href="https://drivli.uz">drivli.uz</a> nazariy imtihonga mashq</li>
-				<li><a href="https://autodrive.uz">autodrive.uz</a> oʻqituvchilar uchun test tuzish</li>
+				<li><a href="https://autodrive.uz">autodrive.uz</a> oʻquvchi kabineti, biletlar va imtihon sinovi</li>
 			</ul>
 		</footer>
 	</>

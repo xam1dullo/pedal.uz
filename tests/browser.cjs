@@ -46,6 +46,9 @@ const checks = {
 	},
 	async 'keyboard: letting the clutch jump up stalls, then try again'(b) {
 		const p = await open(b, '/', { viewport: { width: 1280, height: 900 } });
+		// The trainer is below the hero and takes keys only while it is on screen.
+		await p.locator('#trenajyor').scrollIntoViewIfNeeded();
+		await p.waitForTimeout(200);
 		await p.keyboard.down('a'); await p.waitForTimeout(700); await p.keyboard.up('a');
 		await p.keyboard.press('1');
 		await p.keyboard.press('h');
